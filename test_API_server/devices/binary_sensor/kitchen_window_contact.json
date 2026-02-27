@@ -1,0 +1,16 @@
+{
+  "entity_id": "binary_sensor.kitchen_window_contact",
+  "state": "on",
+  "attributes": {
+    "friendly_name": "Kitchen Window Contact",
+    "device_class": "window",
+    "capabilities": [
+      {
+        "name": "value",
+        "value_type": "boolean"
+      }
+    ]
+  },
+  "last_changed": "2026-02-01T17:17:33.808137+00:00",
+  "last_updated": "2026-02-01T17:17:33.808138+00:00"
+}

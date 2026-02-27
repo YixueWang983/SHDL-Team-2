@@ -1,0 +1,41 @@
+{
+  "entity_id": "vacuum.roborock_s7",
+  "state": "paused",
+  "attributes": {
+    "friendly_name": "Roborock S7",
+    "battery_level": 3,
+    "fan_speed": "standard",
+    "capabilities": [
+      {
+        "name": "start",
+        "value_type": "void"
+      },
+      {
+        "name": "stop",
+        "value_type": "void"
+      },
+      {
+        "name": "pause",
+        "value_type": "void"
+      },
+      {
+        "name": "return_to_base",
+        "value_type": "void"
+      },
+      {
+        "name": "set_fan_speed",
+        "value_type": "enum",
+        "constraints": {
+          "options": [
+            "silent",
+            "standard",
+            "medium",
+            "turbo"
+          ]
+        }
+      }
+    ]
+  },
+  "last_changed": "2026-02-01T17:17:33.809852+00:00",
+  "last_updated": "2026-02-01T17:17:33.809853+00:00"
+}

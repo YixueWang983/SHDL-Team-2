@@ -1,0 +1,21 @@
+{
+  "entity_id": "sensor.kitchen_humidity",
+  "state": "42",
+  "attributes": {
+    "friendly_name": "Kitchen Humidity",
+    "unit_of_measurement": "%",
+    "device_class": "humidity",
+    "capabilities": [
+      {
+        "name": "value",
+        "value_type": "int",
+        "constraints": {
+          "min": 0,
+          "max": 100
+        }
+      }
+    ]
+  },
+  "last_changed": "2026-02-01T17:17:33.807237+00:00",
+  "last_updated": "2026-02-01T17:17:33.807238+00:00"
+}

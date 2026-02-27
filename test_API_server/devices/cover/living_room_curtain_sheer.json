@@ -1,0 +1,33 @@
+{
+  "entity_id": "cover.living_room_curtain_sheer",
+  "state": "open",
+  "attributes": {
+    "friendly_name": "Living Room Curtain Sheer",
+    "current_position": 9,
+    "device_class": "curtain",
+    "capabilities": [
+      {
+        "name": "open_cover",
+        "value_type": "void"
+      },
+      {
+        "name": "close_cover",
+        "value_type": "void"
+      },
+      {
+        "name": "stop_cover",
+        "value_type": "void"
+      },
+      {
+        "name": "set_cover_position",
+        "value_type": "int",
+        "constraints": {
+          "min": 0,
+          "max": 100
+        }
+      }
+    ]
+  },
+  "last_changed": "2026-02-01T17:17:33.808979+00:00",
+  "last_updated": "2026-02-01T17:17:33.808980+00:00"
+}

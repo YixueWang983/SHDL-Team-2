@@ -1,0 +1,19 @@
+{
+  "entity_id": "lock.garage_side_door",
+  "state": "locked",
+  "attributes": {
+    "friendly_name": "Garage Side Door",
+    "capabilities": [
+      {
+        "name": "lock",
+        "value_type": "void"
+      },
+      {
+        "name": "unlock",
+        "value_type": "void"
+      }
+    ]
+  },
+  "last_changed": "2026-02-01T17:17:33.810507+00:00",
+  "last_updated": "2026-02-01T17:17:33.810508+00:00"
+}

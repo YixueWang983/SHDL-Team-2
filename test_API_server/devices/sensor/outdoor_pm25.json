@@ -1,0 +1,20 @@
+{
+  "entity_id": "sensor.outdoor_pm25",
+  "state": "106",
+  "attributes": {
+    "friendly_name": "Outdoor PM2.5",
+    "unit_of_measurement": "µg/m³",
+    "device_class": "pm25",
+    "capabilities": [
+      {
+        "name": "value",
+        "value_type": "int",
+        "constraints": {
+          "min": 0
+        }
+      }
+    ]
+  },
+  "last_changed": "2026-02-01T17:17:33.807708+00:00",
+  "last_updated": "2026-02-01T17:17:33.807709+00:00"
+}

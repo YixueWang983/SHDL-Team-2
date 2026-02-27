@@ -1,0 +1,22 @@
+{
+  "entity_id": "sensor.study_temperature",
+  "state": "26.1",
+  "attributes": {
+    "friendly_name": "Study Temperature",
+    "unit_of_measurement": "°C",
+    "device_class": "temperature",
+    "capabilities": [
+      {
+        "name": "value",
+        "value_type": "float",
+        "constraints": {
+          "min": -20.0,
+          "max": 50.0,
+          "step": 0.1
+        }
+      }
+    ]
+  },
+  "last_changed": "2026-02-01T17:17:33.807348+00:00",
+  "last_updated": "2026-02-01T17:17:33.807349+00:00"
+}

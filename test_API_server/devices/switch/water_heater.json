@@ -1,0 +1,25 @@
+{
+  "entity_id": "switch.water_heater",
+  "state": "off",
+  "attributes": {
+    "friendly_name": "Water Heater",
+    "device_class": "outlet",
+    "current_consumption": 12.438972039639463,
+    "capabilities": [
+      {
+        "name": "turn_on",
+        "value_type": "void"
+      },
+      {
+        "name": "turn_off",
+        "value_type": "void"
+      },
+      {
+        "name": "toggle",
+        "value_type": "void"
+      }
+    ]
+  },
+  "last_changed": "2026-02-01T17:17:33.805821+00:00",
+  "last_updated": "2026-02-01T17:17:33.805823+00:00"
+}

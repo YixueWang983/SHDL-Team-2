@@ -1,0 +1,25 @@
+{
+  "entity_id": "switch.smart_plug_4",
+  "state": "on",
+  "attributes": {
+    "friendly_name": "Smart Plug 4",
+    "device_class": "outlet",
+    "current_consumption": 46.12031138410575,
+    "capabilities": [
+      {
+        "name": "turn_on",
+        "value_type": "void"
+      },
+      {
+        "name": "turn_off",
+        "value_type": "void"
+      },
+      {
+        "name": "toggle",
+        "value_type": "void"
+      }
+    ]
+  },
+  "last_changed": "2026-02-01T17:17:33.806381+00:00",
+  "last_updated": "2026-02-01T17:17:33.806382+00:00"
+}

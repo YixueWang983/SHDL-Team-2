@@ -1,0 +1,19 @@
+{
+  "entity_id": "lock.back_door",
+  "state": "unlocked",
+  "attributes": {
+    "friendly_name": "Back Door",
+    "capabilities": [
+      {
+        "name": "lock",
+        "value_type": "void"
+      },
+      {
+        "name": "unlock",
+        "value_type": "void"
+      }
+    ]
+  },
+  "last_changed": "2026-02-01T17:17:33.810391+00:00",
+  "last_updated": "2026-02-01T17:17:33.810392+00:00"
+}

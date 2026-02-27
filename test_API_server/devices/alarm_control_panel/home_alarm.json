@@ -1,0 +1,37 @@
+{
+  "entity_id": "alarm_control_panel.home_alarm",
+  "state": "disarmed",
+  "attributes": {
+    "friendly_name": "Home Alarm",
+    "code_format": "number",
+    "capabilities": [
+      {
+        "name": "alarm_arm_away",
+        "value_type": "string",
+        "constraints": {
+          "regex": "^\\d{4}$"
+        }
+      },
+      {
+        "name": "alarm_arm_home",
+        "value_type": "string",
+        "constraints": {
+          "regex": "^\\d{4}$"
+        }
+      },
+      {
+        "name": "alarm_disarm",
+        "value_type": "string",
+        "constraints": {
+          "regex": "^\\d{4}$"
+        }
+      },
+      {
+        "name": "alarm_trigger",
+        "value_type": "void"
+      }
+    ]
+  },
+  "last_changed": "2026-02-01T17:17:33.811259+00:00",
+  "last_updated": "2026-02-01T17:17:33.811260+00:00"
+}

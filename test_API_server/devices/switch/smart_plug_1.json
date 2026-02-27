@@ -1,0 +1,25 @@
+{
+  "entity_id": "switch.smart_plug_1",
+  "state": "on",
+  "attributes": {
+    "friendly_name": "Smart Plug 1",
+    "device_class": "outlet",
+    "current_consumption": 82.21934149758039,
+    "capabilities": [
+      {
+        "name": "turn_on",
+        "value_type": "void"
+      },
+      {
+        "name": "turn_off",
+        "value_type": "void"
+      },
+      {
+        "name": "toggle",
+        "value_type": "void"
+      }
+    ]
+  },
+  "last_changed": "2026-02-01T17:17:33.806041+00:00",
+  "last_updated": "2026-02-01T17:17:33.806043+00:00"
+}

@@ -1,0 +1,25 @@
+{
+  "entity_id": "switch.garden_fountain",
+  "state": "off",
+  "attributes": {
+    "friendly_name": "Garden Fountain",
+    "device_class": "outlet",
+    "current_consumption": 24.156663176815652,
+    "capabilities": [
+      {
+        "name": "turn_on",
+        "value_type": "void"
+      },
+      {
+        "name": "turn_off",
+        "value_type": "void"
+      },
+      {
+        "name": "toggle",
+        "value_type": "void"
+      }
+    ]
+  },
+  "last_changed": "2026-02-01T17:17:33.805588+00:00",
+  "last_updated": "2026-02-01T17:17:33.805589+00:00"
+}

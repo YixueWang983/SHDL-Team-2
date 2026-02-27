@@ -1,0 +1,33 @@
+{
+  "entity_id": "cover.bedroom_master_blinds",
+  "state": "open",
+  "attributes": {
+    "friendly_name": "Master Bedroom Blinds",
+    "current_position": 100,
+    "device_class": "blind",
+    "capabilities": [
+      {
+        "name": "open_cover",
+        "value_type": "void"
+      },
+      {
+        "name": "close_cover",
+        "value_type": "void"
+      },
+      {
+        "name": "stop_cover",
+        "value_type": "void"
+      },
+      {
+        "name": "set_cover_position",
+        "value_type": "int",
+        "constraints": {
+          "min": 0,
+          "max": 100
+        }
+      }
+    ]
+  },
+  "last_changed": "2026-02-01T17:17:33.809099+00:00",
+  "last_updated": "2026-02-01T17:17:33.809101+00:00"
+}
